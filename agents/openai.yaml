@@ -1,0 +1,4 @@
+interface:
+  display_name: "集合吧超级万宁叔 · 多人换角色"
+  short_description: "用 Seedance 2.5 参考任务，结合内置的 1080p 视频和多张人物照生成同款"
+  default_prompt: "这是一个参考任务。用 $hero-assembly-remix 调用 Seedance 2.5 的参考任务模式，按上传顺序分配角色，参考内置视频生成超级万宁叔同款。"
